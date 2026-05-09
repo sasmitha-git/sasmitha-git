@@ -2,13 +2,9 @@
 
 I'm **Sasmitha**, a Software Engineering graduate from Birmingham City University (UK).
 
-I build backend-focused full-stack applications — Java, Spring Boot, Docker, 
-WSO2 API Manager, Next.js, and more.
+I build backend-focused full-stack applications.
 
-- 🎓 BSc (Hons) Software Engineering — Second Class Division I (2:1)
-- 🔭 Currently working on: CoC Dashboard — Spring Boot + WSO2 + Redis + Next.js
-- 🌱 Learning: Cloud platforms and security
-- 📍 Based in Sri Lanka
+Outside of work, I enjoy playing pocket billiards and am interested in following the development of science!
 
 ---
 
