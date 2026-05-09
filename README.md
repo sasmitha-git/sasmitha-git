@@ -1,4 +1,4 @@
-# Hi there! 👋
+# Hi there! 🙋‍♂️
 
 I'm **Sasmitha**, a Software Engineering graduate from Birmingham City University (UK).
 
